@@ -1,0 +1,24 @@
+                          Id;Descripcion;Clase
+Responsable inscripto a : 1;IVA Responsable Inscripto;A
+Responsable inscripto a : 6;Responsable Monotributo;A
+Responsable inscripto a : 13;Monotributista Social;A
+Responsable inscripto a : 16;Monotributo Trabajador Independiente Promovido;A
+Responsable inscripto a : 4;IVA Sujeto Exento;B
+Responsable inscripto a : 5;Consumidor Final;B
+Responsable inscripto a : 7;Sujeto No Categorizado;B
+Responsable inscripto a : 8;Proveedor del Exterior;B
+Responsable inscripto a : 9;Cliente del Exterior;B
+Responsable inscripto a : 10;IVA Liberado – Ley N° 19.640;B
+Responsable inscripto a : 15;IVA No Alcanzado;B
+
+Responsable monotributo a : 1;IVA Responsable Inscripto;C
+Responsable monotributo a : 6;Responsable Monotributo;C
+Responsable monotributo a : 13;Monotributista Social;C
+Responsable monotributo a : 16;Monotributo Trabajador Independiente Promovido;C
+Responsable monotributo a : 4;IVA Sujeto Exento;C
+Responsable monotributo a : 7;Sujeto No Categorizado;C
+Responsable monotributo a : 8;Proveedor del Exterior;C
+Responsable monotributo a : 9;Cliente del Exterior;C
+Responsable monotributo a : 10;IVA Liberado – Ley N° 19.640;C
+Responsable monotributo a : 15;IVA No Alcanzado;C
+Responsable monotributo a : 5;Consumidor Final;C

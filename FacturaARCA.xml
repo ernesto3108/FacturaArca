@@ -1,0 +1,4287 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+FacturaARCA
+</name>
+</assembly>
+<members>
+<member name="T:FacturaARCA.My.Resources.Resources">
+<summary>
+  Clase de recurso fuertemente tipado, para buscar cadenas traducidas, etc.
+</summary>
+</member>
+<member name="P:FacturaARCA.My.Resources.Resources.ResourceManager">
+<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member>
+<member name="P:FacturaARCA.My.Resources.Resources.Culture">
+<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
+</summary>
+</member>
+<member name="P:FacturaARCA.DetalleFactura.Subtotal">
+ <summary>
+ SubTotal de Precios sin IVA
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:FacturaARCA.DetalleFactura.SubTotalConIva">
+ <summary>
+ SubTotal del IVA + Precio Total
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:FacturaARCA.DetalleFactura.getIvaUnitario">
+ <summary>
+ Valor de IVA por unidad
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:FacturaARCA.DetalleFactura.getSubTotalIva">
+ <summary>
+ SubTotal del Iva Unicamente
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:FacturaARCA.Factura.SubTotalPreDescuento">
+ <summary>
+ Sumarizacion de los subtotales (cantidad + pUnitario) sin iva ni descuentos
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:FacturaARCA.Factura.Descuento">
+ <summary>
+ Valor Positivo que se substrae del neto
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:FacturaARCA.Factura.SubTotalNeto">
+ <summary>
+ SubTotalPreDescuento incluido el descuento
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:FacturaARCA.Form1.ConsultarPadrónA4(System.Int64,System.String,System.String,System.Int64)">
+ <summary>
+ Realiza la consulta de un CUIT al Padrón Alcance 4 utilizando la Web Reference wspsa4.
+ </summary>
+</member>
+<member name="M:FacturaARCA.ConsultorPadronARCA.CrearXmlTRA(System.String)">
+ <summary>
+ Construye el XML de Requerimiento de Acceso (TRA) con zona horaria estricta de ARCA
+ </summary>
+</member>
+<member name="M:FacturaARCA.ConsultorPadronARCA.FirmarCms(System.String,System.String,System.String)">
+ <summary>
+ Firma digitalmente el TRA usando el certificado PFX y genera un contenedor CMS en Base64
+ </summary>
+</member>
+<member name="M:FacturaARCA.ConsultorPadronARCA.AutenticarWSAA(System.String,System.String)">
+ <summary>
+ Conecta al WSAA utilizando el proxy de tu espacio de nombres "ar.gob.arca.awshomo"
+ </summary>
+</member>
+<member name="M:FacturaARCA.ConsultorPadronARCA.ConsultarDatosPadron(System.Int64,System.Int64,System.String,System.String)">
+ <summary>
+ Consulta el Padrón Constancia de Inscripción usando tus referencias de servicio y devuelve una DataTable
+ </summary>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.#ctor">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaListCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersona_v2Completed">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.dummyCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaList_v2Completed">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersona(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaAsync(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaAsync(System.String,System.String,System.Int64,System.Int64,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaList(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaListAsync(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaListAsync(System.String,System.String,System.Int64,System.Int64[],System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersona_v2(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersona_v2Async(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersona_v2Async(System.String,System.String,System.Int64,System.Int64,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.dummy">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.dummyAsync">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.dummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaList_v2(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaList_v2Async(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.getPersonaList_v2Async(System.String,System.String,System.Int64,System.Int64[],System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.awshomo.PersonaServiceA5.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.personaReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.datosGenerales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.datosMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.datosRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.errorConstancia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.errorMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.errorRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaReturn.metadata">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.datosGenerales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.apellido">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.caracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.dependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.domicilioFiscal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.esSucesion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.estadoClave">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.fechaContratoSocial">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.fechaContratoSocialSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.fechaFallecimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.fechaFallecimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.idPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.mesCierre">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.mesCierreSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.nombre">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.razonSocial">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.tipoClave">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosGenerales.tipoPersona">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.caracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.descripcionCaracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.fechaSolicitud">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.fechaSolicitudSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.idCaracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.idCaracterizacionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.caracterizacion.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.dummyReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dummyReturn.appserver">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dummyReturn.authserver">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dummyReturn.dbserver">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.persona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.persona.datosGenerales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.persona.datosMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.persona.datosRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.persona.errorConstancia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.persona.errorMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.persona.errorRegimenGeneral">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.datosMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosMonotributo.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosMonotributo.actividadMonotributista">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosMonotributo.categoriaMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosMonotributo.componenteDeSociedad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosMonotributo.impuesto">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.descripcionActividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.idActividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.idActividadSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.nomenclador">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.nomencladorSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.ordenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.actividad.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.categoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.descripcionCategoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.idCategoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.idCategoriaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.categoria.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.relacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.apellidoPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.ffRelacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.ffRelacionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.ffVencimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.ffVencimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.idPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.idPersonaAsociadaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.nombrePersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.razonSocialPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.relacion.tipoComponente">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.impuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.descripcionImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.estadoImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.motivo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.impuesto.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.datosRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosRegimenGeneral.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosRegimenGeneral.categoriaAutonomo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosRegimenGeneral.impuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.datosRegimenGeneral.regimen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.regimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.descripcionRegimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.idRegimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.idRegimenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.periodoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.regimen.tipoRegimen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.errorConstancia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorConstancia.apellido">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorConstancia.error">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorConstancia.idPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorConstancia.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorConstancia.nombre">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.errorMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorMonotributo.error">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorMonotributo.mensaje">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.errorRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorRegimenGeneral.error">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.errorRegimenGeneral.mensaje">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.personaListReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaListReturn.metadata">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.personaListReturn.persona">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.metadata">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.metadata.fechaHora">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.metadata.fechaHoraSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.metadata.servidor">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.domicilio">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.codPostal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.datoAdicional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.descripcionProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.direccion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.idProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.idProvinciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.localidad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.tipoDatoAdicional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.domicilio.tipoDomicilio">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.dependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.codPostal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.descripcionDependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.descripcionProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.direccion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.idDependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.idDependenciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.idProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.idProvinciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dependencia.localidad">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersonaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersonaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.getPersonaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersonaListCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersonaListCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.getPersonaListCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersona_v2CompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersona_v2CompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.getPersona_v2CompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.dummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.dummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.dummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersonaList_v2CompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.awshomo.getPersonaList_v2CompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.awshomo.getPersonaList_v2CompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.#ctor">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaListCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersona_v2Completed">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.dummyCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaList_v2Completed">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersona(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaAsync(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaAsync(System.String,System.String,System.Int64,System.Int64,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaList(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaListAsync(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaListAsync(System.String,System.String,System.Int64,System.Int64[],System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersona_v2(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersona_v2Async(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersona_v2Async(System.String,System.String,System.Int64,System.Int64,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.dummy">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.dummyAsync">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.dummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaList_v2(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaList_v2Async(System.String,System.String,System.Int64,System.Int64[])">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.getPersonaList_v2Async(System.String,System.String,System.Int64,System.Int64[],System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.ar.gob.arca.aws.PersonaServiceA5.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.personaReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.datosGenerales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.datosMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.datosRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.errorConstancia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.errorMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.errorRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaReturn.metadata">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.datosGenerales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.apellido">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.caracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.dependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.domicilioFiscal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.esSucesion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.estadoClave">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.fechaContratoSocial">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.fechaContratoSocialSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.fechaFallecimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.fechaFallecimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.idPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.mesCierre">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.mesCierreSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.nombre">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.razonSocial">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.tipoClave">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosGenerales.tipoPersona">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.caracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.descripcionCaracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.fechaSolicitud">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.fechaSolicitudSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.idCaracterizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.idCaracterizacionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.caracterizacion.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.dummyReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dummyReturn.appserver">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dummyReturn.authserver">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dummyReturn.dbserver">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.persona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.persona.datosGenerales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.persona.datosMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.persona.datosRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.persona.errorConstancia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.persona.errorMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.persona.errorRegimenGeneral">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.datosMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosMonotributo.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosMonotributo.actividadMonotributista">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosMonotributo.categoriaMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosMonotributo.componenteDeSociedad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosMonotributo.impuesto">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.descripcionActividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.idActividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.idActividadSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.nomenclador">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.nomencladorSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.ordenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.actividad.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.categoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.descripcionCategoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.idCategoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.idCategoriaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.categoria.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.relacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.apellidoPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.ffRelacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.ffRelacionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.ffVencimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.ffVencimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.idPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.idPersonaAsociadaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.nombrePersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.razonSocialPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.relacion.tipoComponente">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.impuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.descripcionImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.estadoImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.motivo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.impuesto.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.datosRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosRegimenGeneral.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosRegimenGeneral.categoriaAutonomo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosRegimenGeneral.impuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.datosRegimenGeneral.regimen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.regimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.descripcionRegimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.idRegimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.idRegimenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.periodoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.regimen.tipoRegimen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.errorConstancia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorConstancia.apellido">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorConstancia.error">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorConstancia.idPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorConstancia.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorConstancia.nombre">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.errorMonotributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorMonotributo.error">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorMonotributo.mensaje">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.errorRegimenGeneral">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorRegimenGeneral.error">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.errorRegimenGeneral.mensaje">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.personaListReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaListReturn.metadata">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.personaListReturn.persona">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.metadata">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.metadata.fechaHora">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.metadata.fechaHoraSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.metadata.servidor">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.domicilio">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.codPostal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.datoAdicional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.descripcionProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.direccion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.idProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.idProvinciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.localidad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.tipoDatoAdicional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.domicilio.tipoDomicilio">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.dependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.codPostal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.descripcionDependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.descripcionProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.direccion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.idDependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.idDependenciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.idProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.idProvinciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dependencia.localidad">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersonaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersonaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.getPersonaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersonaListCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersonaListCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.getPersonaListCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersona_v2CompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersona_v2CompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.getPersona_v2CompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.dummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.dummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.dummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersonaList_v2CompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.ar.gob.arca.aws.getPersonaList_v2CompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.ar.gob.arca.aws.getPersonaList_v2CompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Service">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.#ctor">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECAESolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECompTotXRequestCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEDummyCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECompUltimoAutorizadoCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECompConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECAEARegInformativoCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECAEASolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECAEASinMovimientoConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECAEASinMovimientoInformarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FECAEAConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetCotizacionCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposTributosCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposMonedasCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposIvaCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposOpcionalCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposConceptoCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetPtosVentaCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposCbteCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetCondicionIvaReceptorCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposDocCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetTiposPaisesCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wswhomo.Service.FEParamGetActividadesCompleted">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAESolicitar(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAESolicitarAsync(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAESolicitarAsync(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECAERequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompTotXRequest(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompTotXRequestAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompTotXRequestAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEDummy">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEDummyAsync">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEDummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompUltimoAutorizado(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompUltimoAutorizadoAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompUltimoAutorizadoAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompConsultar(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompConsultarAsync(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECompConsultarAsync(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECompConsultaReq,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEARegInformativo(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEARegInformativoAsync(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEARegInformativoAsync(FacturaARCA.wswhomo.FEAuthRequest,FacturaARCA.wswhomo.FECAEARequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASolicitar(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASolicitarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASolicitarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASinMovimientoConsultar(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASinMovimientoConsultarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASinMovimientoConsultarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASinMovimientoInformar(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASinMovimientoInformarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEASinMovimientoInformarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEAConsultar(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEAConsultarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FECAEAConsultarAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetCotizacion(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetCotizacionAsync(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetCotizacionAsync(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposTributos(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposTributosAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposTributosAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposMonedas(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposMonedasAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposMonedasAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposIva(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposIvaAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposIvaAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposOpcional(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposOpcionalAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposOpcionalAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposConcepto(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposConceptoAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposConceptoAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetPtosVenta(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetPtosVentaAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetPtosVentaAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposCbte(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposCbteAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposCbteAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetCondicionIvaReceptor(FacturaARCA.wswhomo.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetCondicionIvaReceptorAsync(FacturaARCA.wswhomo.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetCondicionIvaReceptorAsync(FacturaARCA.wswhomo.FEAuthRequest,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposDoc(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposDocAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposDocAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposPaises(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposPaisesAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetTiposPaisesAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetActividades(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetActividadesAsync(FacturaARCA.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.FEParamGetActividadesAsync(FacturaARCA.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wswhomo.Service.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEAuthRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEAuthRequest.Token">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEAuthRequest.Sign">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEAuthRequest.Cuit">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.ActividadesTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ActividadesTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ActividadesTipo.Orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ActividadesTipo.Desc">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEActividadesResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEActividadesResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEActividadesResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEActividadesResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Err">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Err.Code">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Err.Msg">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Evt">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Evt.Code">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Evt.Msg">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.PaisTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.PaisTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.PaisTipo.Desc">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEPaisResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEPaisResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEPaisResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEPaisResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.DocTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DocTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.CondicionIvaReceptor">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CondicionIvaReceptor.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CondicionIvaReceptor.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CondicionIvaReceptor.Cmp_Clase">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.CondicionIvaReceptorResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CondicionIvaReceptorResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CondicionIvaReceptorResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CondicionIvaReceptorResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.CbteTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.PtoVenta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.PtoVenta.Nro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.PtoVenta.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.PtoVenta.Bloqueado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.PtoVenta.FchBaja">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEPtoVentaResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEPtoVentaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEPtoVentaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEPtoVentaResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.ConceptoTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.ConceptoTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.ConceptoTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.OpcionalTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.OpcionalTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.OpcionalTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.IvaTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.IvaTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.IvaTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Moneda">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Moneda.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Moneda.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Moneda.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Moneda.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.MonedaResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.MonedaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.MonedaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.MonedaResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.TributoTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.TributoTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.TributoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.TributoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.TributoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FETributoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FETributoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FETributoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FETributoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Cotizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Cotizacion.MonId">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Cotizacion.MonCotiz">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Cotizacion.FchCotiz">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECotizacionResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECotizacionResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECotizacionResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECotizacionResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMov">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMov.CAEA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMov.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMov.PtoVta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMovResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMovConsResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovConsResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovConsResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovConsResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEAGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.CAEA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.Periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.Orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.FchVigDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.FchVigHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.FchTopeInf">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGet.Observaciones">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Obs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Obs.Code">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Obs.Msg">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEAGetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGetResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGetResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAGetResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEAResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAResponse.Events">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAResponse.Errors">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEACabResponse">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECabResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.Cuit">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.CantReg">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabResponse.Reproceso">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAECabResponse">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEADetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEADetResponse.CAEA">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEDetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.Concepto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.DocNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.CbteDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.CbteHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.CbteFch">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetResponse.Observaciones">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEDetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEDetResponse.CAE">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEDetResponse.CAEFchVto">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEARequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEARequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEARequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEACabRequest">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECabRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabRequest.CantReg">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabRequest.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECabRequest.CbteTipo">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAECabRequest">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEADetRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEADetRequest.CAEA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEADetRequest.CbteFchHsGen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEDetRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.Concepto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.DocNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CbteDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CbteHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CbteFch">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.ImpTotal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.ImpTotConc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.ImpNeto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.ImpOpEx">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.ImpTrib">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.ImpIVA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.FchServDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.FchServHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.FchVtoPago">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.MonId">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.MonCotiz">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.MonCotizSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CanMisMonExt">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CondicionIVAReceptorId">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CondicionIVAReceptorIdSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.CbtesAsoc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.Tributos">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.Iva">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.Opcionales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.Compradores">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.PeriodoAsoc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDetRequest.Actividades">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.CbteAsoc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteAsoc.Tipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteAsoc.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteAsoc.Nro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteAsoc.Cuit">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.CbteAsoc.CbteFch">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Tributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Tributo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Tributo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Tributo.BaseImp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Tributo.Alic">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Tributo.Importe">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.AlicIva">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.AlicIva.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.AlicIva.BaseImp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.AlicIva.Importe">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Opcional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Opcional.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Opcional.Valor">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Comprador">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Comprador.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Comprador.DocNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Comprador.Porcentaje">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Periodo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Periodo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.Actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.Actividad.Id">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEDetRequest">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompConsResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.CodAutorizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.FchVto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.Observaciones">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompConsultaResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultaResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompConsultaReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultaReq.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultaReq.CbteNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultaReq.PtoVta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FERecuperaLastCbteResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERecuperaLastCbteResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERecuperaLastCbteResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERecuperaLastCbteResponse.CbteNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERecuperaLastCbteResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERecuperaLastCbteResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.DummyResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DummyResponse.AppServer">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DummyResponse.DbServer">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.DummyResponse.AuthServer">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FERegXReqResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERegXReqResponse.RegXReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERegXReqResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FERegXReqResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEResponse.Events">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEResponse.Errors">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAERequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAERequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAERequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAESolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAESolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAESolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompTotXRequestCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompTotXRequestCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompTotXRequestCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEDummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEDummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEDummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompUltimoAutorizadoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompUltimoAutorizadoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompUltimoAutorizadoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECompConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECompConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEARegInformativoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEARegInformativoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEARegInformativoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMovimientoConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMovimientoConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovimientoConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMovimientoInformarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEASinMovimientoInformarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEASinMovimientoInformarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEAConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FECAEAConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FECAEAConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetCotizacionCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetCotizacionCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetCotizacionCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposTributosCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposTributosCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposTributosCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposMonedasCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposMonedasCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposMonedasCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposIvaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposIvaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposIvaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposOpcionalCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposOpcionalCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposOpcionalCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposConceptoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposConceptoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposConceptoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetPtosVentaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetPtosVentaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetPtosVentaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposCbteCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposCbteCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposCbteCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetCondicionIvaReceptorCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetCondicionIvaReceptorCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetCondicionIvaReceptorCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposDocCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposDocCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposDocCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposPaisesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetTiposPaisesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetTiposPaisesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetActividadesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wswhomo.FEParamGetActividadesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wswhomo.FEParamGetActividadesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Service">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.#ctor">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECAESolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECompTotXRequestCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEDummyCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECompUltimoAutorizadoCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECompConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECAEARegInformativoCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECAEASolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECAEASinMovimientoConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECAEASinMovimientoInformarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FECAEAConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetCotizacionCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposTributosCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposMonedasCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposIvaCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposOpcionalCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposConceptoCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetPtosVentaCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposCbteCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetCondicionIvaReceptorCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposDocCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetTiposPaisesCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.servicios1.Service.FEParamGetActividadesCompleted">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAESolicitar(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAESolicitarAsync(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAESolicitarAsync(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECAERequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompTotXRequest(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompTotXRequestAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompTotXRequestAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEDummy">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEDummyAsync">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEDummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompUltimoAutorizado(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompUltimoAutorizadoAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompUltimoAutorizadoAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompConsultar(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompConsultarAsync(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECompConsultarAsync(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECompConsultaReq,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEARegInformativo(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEARegInformativoAsync(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEARegInformativoAsync(FacturaARCA.servicios1.FEAuthRequest,FacturaARCA.servicios1.FECAEARequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASolicitar(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASolicitarAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASolicitarAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASinMovimientoConsultar(FacturaARCA.servicios1.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASinMovimientoConsultarAsync(FacturaARCA.servicios1.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASinMovimientoConsultarAsync(FacturaARCA.servicios1.FEAuthRequest,System.String,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASinMovimientoInformar(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASinMovimientoInformarAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEASinMovimientoInformarAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEAConsultar(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEAConsultarAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FECAEAConsultarAsync(FacturaARCA.servicios1.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetCotizacion(FacturaARCA.servicios1.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetCotizacionAsync(FacturaARCA.servicios1.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetCotizacionAsync(FacturaARCA.servicios1.FEAuthRequest,System.String,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposTributos(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposTributosAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposTributosAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposMonedas(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposMonedasAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposMonedasAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposIva(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposIvaAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposIvaAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposOpcional(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposOpcionalAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposOpcionalAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposConcepto(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposConceptoAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposConceptoAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetPtosVenta(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetPtosVentaAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetPtosVentaAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposCbte(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposCbteAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposCbteAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetCondicionIvaReceptor(FacturaARCA.servicios1.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetCondicionIvaReceptorAsync(FacturaARCA.servicios1.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetCondicionIvaReceptorAsync(FacturaARCA.servicios1.FEAuthRequest,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposDoc(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposDocAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposDocAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposPaises(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposPaisesAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetTiposPaisesAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetActividades(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetActividadesAsync(FacturaARCA.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.FEParamGetActividadesAsync(FacturaARCA.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.servicios1.Service.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEAuthRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEAuthRequest.Token">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEAuthRequest.Sign">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEAuthRequest.Cuit">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.ActividadesTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ActividadesTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ActividadesTipo.Orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ActividadesTipo.Desc">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEActividadesResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEActividadesResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEActividadesResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEActividadesResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Err">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Err.Code">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Err.Msg">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Evt">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Evt.Code">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Evt.Msg">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.PaisTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.PaisTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.PaisTipo.Desc">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEPaisResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEPaisResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEPaisResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEPaisResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.DocTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DocTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.CondicionIvaReceptor">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CondicionIvaReceptor.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CondicionIvaReceptor.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CondicionIvaReceptor.Cmp_Clase">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.CondicionIvaReceptorResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CondicionIvaReceptorResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CondicionIvaReceptorResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CondicionIvaReceptorResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.CbteTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.PtoVenta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.PtoVenta.Nro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.PtoVenta.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.PtoVenta.Bloqueado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.PtoVenta.FchBaja">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEPtoVentaResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEPtoVentaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEPtoVentaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEPtoVentaResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.ConceptoTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.ConceptoTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.ConceptoTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.OpcionalTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.OpcionalTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.OpcionalTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.IvaTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.IvaTipoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.IvaTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Moneda">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Moneda.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Moneda.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Moneda.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Moneda.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.MonedaResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.MonedaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.MonedaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.MonedaResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.TributoTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.TributoTipo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.TributoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.TributoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.TributoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FETributoResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FETributoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FETributoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FETributoResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Cotizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Cotizacion.MonId">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Cotizacion.MonCotiz">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Cotizacion.FchCotiz">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECotizacionResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECotizacionResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECotizacionResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECotizacionResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMov">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMov.CAEA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMov.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMov.PtoVta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMovResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMovConsResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovConsResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovConsResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovConsResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEAGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.CAEA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.Periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.Orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.FchVigDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.FchVigHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.FchTopeInf">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGet.Observaciones">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Obs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Obs.Code">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Obs.Msg">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEAGetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGetResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGetResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAGetResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEAResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAResponse.Events">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAResponse.Errors">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEACabResponse">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECabResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.Cuit">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.CantReg">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabResponse.Reproceso">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAECabResponse">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEADetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEADetResponse.CAEA">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEDetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.Concepto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.DocNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.CbteDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.CbteHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.CbteFch">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetResponse.Observaciones">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEDetResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEDetResponse.CAE">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEDetResponse.CAEFchVto">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEARequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEARequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEARequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEACabRequest">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECabRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabRequest.CantReg">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabRequest.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECabRequest.CbteTipo">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAECabRequest">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEADetRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEADetRequest.CAEA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEADetRequest.CbteFchHsGen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEDetRequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.Concepto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.DocNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CbteDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CbteHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CbteFch">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.ImpTotal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.ImpTotConc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.ImpNeto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.ImpOpEx">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.ImpTrib">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.ImpIVA">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.FchServDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.FchServHasta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.FchVtoPago">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.MonId">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.MonCotiz">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.MonCotizSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CanMisMonExt">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CondicionIVAReceptorId">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CondicionIVAReceptorIdSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.CbtesAsoc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.Tributos">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.Iva">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.Opcionales">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.Compradores">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.PeriodoAsoc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDetRequest.Actividades">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.CbteAsoc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteAsoc.Tipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteAsoc.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteAsoc.Nro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteAsoc.Cuit">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.CbteAsoc.CbteFch">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Tributo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Tributo.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Tributo.Desc">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Tributo.BaseImp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Tributo.Alic">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Tributo.Importe">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.AlicIva">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.AlicIva.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.AlicIva.BaseImp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.AlicIva.Importe">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Opcional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Opcional.Id">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Opcional.Valor">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Comprador">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Comprador.DocTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Comprador.DocNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Comprador.Porcentaje">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Periodo.FchDesde">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Periodo.FchHasta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.Actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.Actividad.Id">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEDetRequest">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompConsResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.CodAutorizacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.FchVto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.Observaciones">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompConsultaResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultaResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompConsultaReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultaReq.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultaReq.CbteNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultaReq.PtoVta">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FERecuperaLastCbteResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERecuperaLastCbteResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERecuperaLastCbteResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERecuperaLastCbteResponse.CbteNro">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERecuperaLastCbteResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERecuperaLastCbteResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.DummyResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DummyResponse.AppServer">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DummyResponse.DbServer">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.DummyResponse.AuthServer">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FERegXReqResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERegXReqResponse.RegXReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERegXReqResponse.Errors">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FERegXReqResponse.Events">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEResponse">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEResponse.Events">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEResponse.Errors">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAERequest">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAERequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAERequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAESolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAESolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAESolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompTotXRequestCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompTotXRequestCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompTotXRequestCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEDummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEDummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEDummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompUltimoAutorizadoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompUltimoAutorizadoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompUltimoAutorizadoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECompConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECompConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEARegInformativoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEARegInformativoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEARegInformativoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMovimientoConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMovimientoConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovimientoConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMovimientoInformarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEASinMovimientoInformarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEASinMovimientoInformarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEAConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FECAEAConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FECAEAConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetCotizacionCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetCotizacionCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetCotizacionCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposTributosCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposTributosCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposTributosCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposMonedasCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposMonedasCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposMonedasCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposIvaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposIvaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposIvaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposOpcionalCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposOpcionalCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposOpcionalCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposConceptoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposConceptoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposConceptoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetPtosVentaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetPtosVentaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetPtosVentaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposCbteCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposCbteCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposCbteCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetCondicionIvaReceptorCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetCondicionIvaReceptorCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetCondicionIvaReceptorCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposDocCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposDocCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposDocCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposPaisesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetTiposPaisesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetTiposPaisesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetActividadesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.servicios1.FEParamGetActividadesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.servicios1.FEParamGetActividadesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wsaa.LoginCMSService">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wsaa.LoginCMSService.#ctor">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.wsaa.LoginCMSService.loginCmsCompleted">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wsaa.LoginCMSService.loginCms(System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wsaa.LoginCMSService.loginCmsAsync(System.String)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wsaa.LoginCMSService.loginCmsAsync(System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.wsaa.LoginCMSService.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wsaa.loginCmsCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.wsaa.loginCmsCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.wsaa.loginCmsCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.PersonaServiceA4">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.#ctor">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.WSPSA4.PersonaServiceA4.dummyCompleted">
+<remarks/>
+</member>
+<member name="E:FacturaARCA.WSPSA4.PersonaServiceA4.getPersonaCompleted">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.dummy">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.dummyAsync">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.dummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.getPersona(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.getPersonaAsync(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.getPersonaAsync(System.String,System.String,System.Int64,System.Int64,System.Object)">
+<remarks/>
+</member>
+<member name="M:FacturaARCA.WSPSA4.PersonaServiceA4.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.dummyReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dummyReturn.appserver">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dummyReturn.authserver">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dummyReturn.dbserver">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.telefono">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.telefono.numero">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.telefono.numeroSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.telefono.tipoLinea">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.telefono.tipoTelefono">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.relacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.ffRelacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.ffRelacionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.ffVencimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.ffVencimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.idPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.idPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.idPersonaAsociadaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.subtipoRelacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.relacion.tipoRelacion">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.regimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.descripcionRegimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.diaPeriodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.diaPeriodoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.estado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.idRegimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.idRegimenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.periodoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.regimen.tipoRegimen">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.impuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.descripcionImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.diaPeriodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.diaPeriodoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.estado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.ffInscripcion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.ffInscripcionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.impuesto.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.email">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.email.direccion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.email.estado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.email.tipoEmail">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.domicilio">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.codPostal">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.datoAdicional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.descripcionProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.direccion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.idProvincia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.idProvinciaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.localidad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.ordenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.tipoDatoAdicional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.domicilio.tipoDomicilio">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.dependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dependencia.descripcionDependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dependencia.idDependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dependencia.idDependenciaSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.categoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.descripcionCategoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.estado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.idCategoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.idCategoriaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.idImpuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.categoria.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.descripcionActividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.idActividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.idActividadSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.nomenclador">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.nomencladorSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.orden">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.ordenSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.periodo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.actividad.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.persona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.actividad">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.apellido">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.cantidadSociosEmpresaMono">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.cantidadSociosEmpresaMonoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.categoria">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.claveInactivaAsociada">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.dependencia">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.domicilio">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.email">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.estadoClave">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaContratoSocial">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaContratoSocialSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaFallecimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaFallecimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaInscripcion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaInscripcionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaJubilado">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaJubiladoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaNacimiento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaNacimientoSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaVencimientoMigracion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.fechaVencimientoMigracionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.formaJuridica">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.idPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.impuesto">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.leyJubilacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.leyJubilacionSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.localidadInscripcion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.mesCierre">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.mesCierreSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.nombre">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.numeroDocumento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.numeroInscripcion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.organismoInscripcion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.organismoOriginante">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.porcentajeCapitalNacional">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.porcentajeCapitalNacionalSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.provinciaInscripcion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.razonSocial">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.regimen">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.relacion">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.sexo">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.telefono">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.tipoClave">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.tipoDocumento">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.tipoOrganismoOriginante">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.tipoPersona">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.persona.tipoResidencia">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.metadata">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.metadata.fechaHora">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.metadata.fechaHoraSpecified">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.metadata.servidor">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.personaReturn">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.personaReturn.metadata">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.personaReturn.persona">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.dummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.dummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.dummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.getPersonaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:FacturaARCA.WSPSA4.getPersonaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:FacturaARCA.WSPSA4.getPersonaCompletedEventArgs.Result">
+<remarks/>
+</member>
+</members>
+</doc>

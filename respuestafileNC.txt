@@ -1,0 +1,6 @@
+Estado Esp: A
+CAE: 86491144998877
+Vto: 20261217
+p.v.: 1
+Desde-Hasta(NC): 4-4
+

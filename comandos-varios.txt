@@ -1,0 +1,35 @@
+﻿rem -funcion 1
+rem FacturaARCA -catIVA 6 -cuit 30000000007 -FA 4315 -3 2000 -4 1105 -5 1210 -modoT 
+rem FacturaARCA -consultarcuit 20xxxx72425 -modoP -s -a -agregarcuit 
+rem FacturaARCA -consultarcuit 20xxxx50694 -modoP -s -a -agregarcuit 
+rem FacturaARCA -catIVA 6 -cuit 20xxxx62425 -FA 1210 -5 1210 -a -modoP 
+
+rem FacturaARCA -funcion 99 -f -s -a 
+rem FacturaARCA -funcion 1 -f -s -a 
+rem FacturaARCA -funcion 2 -f -s -a
+rem FacturaARCA -funcion 3 -f -s -a
+rem FacturaARCA -funcion 4 -f -s -a
+rem FacturaARCA -funcion obtenertiposdemonedas -f -s 
+rem FacturaARCA -funcion obtenercategoriasdeiva -f -s 
+rem FacturaARCA -modoT -s -f -agregarcuit -consultarcuit 20188192514
+rem FacturaARCA -modoP -s -f -agregarcuit -consultarcuit 30671452433
+rem categorias de iva
+REM 1 responsable inscripto
+REM 4 exento
+REM 5 consumidor final
+REM 6 responsable monotributo
+REM 9 proveedor del exterior
+REM 10 cliente del exterior
+REM 14 organismo del estado / público
+
+rem FacturaARCA -f -s -a -funcion 99
+rem FacturaARCA -catIVA 1 -cuit 30000000007 -FA 4315 -3 2000 0 -4 1105 -5 1210 -s -a 
+rem FacturaARCA -fechaTA 2026/09/16 04:22:32 -catIVA 6 -cuit 20xxxx82425 -FA 4315 -3 2000 0 -4 1105 -5 1210 -mT 
+rem FacturaARCA -fechaTA 2026/09/16 04:22:32 -catIVA 6 -cuit 20xxxx24643 -FA 4315 -3 2000 0 -4 1105 -5 1210 -mT
+rem FacturaARCA -fechaTA 2026/09/16 04:22:32 -catIVA 1 -cuit 30xxxx21510 -FA 4315 -3 2000 0 -4 1105 -5 1210 -mT 
+
+rem FacturaARCA -f -s -a -funcion 99
+rem FacturaARCA -catIVA 1 -cuit 30000000007 -FA 4315 -3 2000 0 -4 1105 -5 1210 -s -a 
+rem FacturaARCA -fechaTA 2026/09/16 04:22:32 -catIVA 6 -cuit 20xxxx82425 -FA 4315 -3 2000 0 -4 1000 105 -5 1210 -mT 
+rem FacturaARCA -solicitarTA 2026/09/16 04:22:32 -catIVA 6 -cuit 20xxxx24643 -FA 4315 -3 2000 0 -4 1105 -5 1210 -mT
+rem FacturaARCA -solicitarTA 2026/09/16 04:22:32 -catIVA 1 -cuit 30xxxx21510 -FA 4315 -3 2000 0 -4 1105 -5 1210 -mT 

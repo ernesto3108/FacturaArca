@@ -1,0 +1,37 @@
+IdComprobante;Descripcion;Letra;Signo;Activo
+1;Factura A;A;1;True
+2;Nota de Débito A;A;1;True
+3;Nota de Crédito A;A;-1;True
+6;Factura B;B;1;True
+7;Nota de Débito B;B;1;True
+8;Nota de Crédito B;B;-1;True
+4;Recibos A;A;1;True
+5;Notas de Venta al contado A;A;1;True
+9;Recibos B;B;1;True
+10;Notas de Venta al contado B;B;1;True
+63;Liquidacion A;A;1;True
+64;Liquidacion B;B;1;True
+34;Cbtes. A del Anexo I, Apartado A,inc.f),R.G.Nro. 1415;A;1;True
+35;Cbtes. B del Anexo I,Apartado A,inc. f),R.G. Nro. 1415;B;1;True
+39;Otros comprobantes A que cumplan con R.G.Nro. 1415;A;1;True
+40;Otros comprobantes B que cumplan con R.G.Nro. 1415;B;1;True
+60;Cta de Vta y Liquido prod. A;A;1;True
+61;Cta de Vta y Liquido prod. B;B;1;True
+11;Factura C;C;1;True
+12;Nota de Débito C;C;1;True
+13;Nota de Crédito C;C;-1;True
+15;Recibo C;C;1;True
+49;Comprobante de Compra de Bienes Usados a Consumidor Final;;1;True
+51;Factura A con Leyenda "Operación Sujeta a Retención";A;1;True
+52;Nota de Débito A con Leyenda "Operación Sujeta a Retención";A;1;True
+53;Nota de Crédito A con Leyenda "Operación Sujeta a Retención";A;-1;True
+54;Recibo A con Leyenda "Operación Sujeta a Retención";A;1;True
+201;Factura de Crédito electrónica MiPyMEs (FCE) A;A;-1;True
+202;Nota de Débito electrónica MiPyMEs (FCE) A;A;1;True
+203;Nota de Crédito electrónica MiPyMEs (FCE) A;A;-1;True
+206;Factura de Crédito electrónica MiPyMEs (FCE) B;B;-1;True
+207;Nota de Débito electrónica MiPyMEs (FCE) B;B;1;True
+208;Nota de Crédito electrónica MiPyMEs (FCE) B;B;-1;True
+211;Factura de Crédito electrónica MiPyMEs (FCE) C;C;-1;True
+212;Nota de Débito electrónica MiPyMEs (FCE) C;C;1;True
+213;Nota de Crédito electrónica MiPyMEs (FCE) C;C;-1;True

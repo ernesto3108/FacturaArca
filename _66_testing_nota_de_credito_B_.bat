@@ -1,0 +1,3 @@
+REM NOTA DE CREDITO B 
+REM OPCIONES
+FacturaARCA.exe  -modoT -NC B  1 1049 -a

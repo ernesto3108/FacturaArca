@@ -1,0 +1,13 @@
+Estado : A
+Documento Tipo: 80
+Numero Documento Tipo: 20436882425
+Estado Esp: A
+Tipo factura: A
+Total factura: 331.5
+IVA Total factura: 57.53
+CAE: 86496633827068
+Vto: 20261217
+p.v.: 00007
+Desde-Hasta: 78-78
+Obs: El credito fiscal discriminado en el presente comprobante solo podra ser computado a efectos del Procedimiento permanente de transicion al Regimen General. (10217)
+

@@ -1,0 +1,15 @@
+﻿REM EN MODO PRODUCCION (GUARDA EL RESULTADO DE LA CONSULTA). EL ULTIMO CUIT CONSULTADO EN "cuitfile.txt"
+REM CON LAS OPCIONES -agregarCUIT GUARDA TODAS LAS CONSULTAS DE LOS CUIT EN  "cuitsfile.txt", ADEMAS
+REM LA OPCION -s MUESTRA MENSAJES DEL SISTEMA
+REM LA OPCION -f MUESTRA MENSAJES DE LOS ARCHIVOS
+REM LA OPCION -a MUESTRA MENSAJES DE ARCA
+REM LA OPCION -modoP TRABAJA EN MODO PRODUCCION
+REM LA OPCION -agregarcuit GRABA LA CONSULTA (AÑADE) EN EL ARCHIVO "cuitsfile.txt" Y ACTUALIZA "cuitfile.txt" 
+REM EJECUTAR ALGUNAS DE LAS SIGUIENTES CONSULTAS:
+REM -funcion 99 todas las consultas funcion 1,2,3,4,99 
+FacturaARCA -s -f -a -modoP -funcion 1  
+FacturaARCA -s -f -a -modoP -funcion 2 
+FacturaARCA -s -f -a -modoP -funcion 3 
+FacturaARCA -s -f -a -modoP -funcion 4 
+FacturaARCA -s -f -a -modoP -funcion 99 
+ 

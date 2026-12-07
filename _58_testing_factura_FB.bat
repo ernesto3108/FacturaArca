@@ -1,0 +1,3 @@
+REM FACTURA B CONSUMIDOR FINAL 21% IVA
+rem FacturaARCA -FB 100000 -a -modoT 
+FacturaARCA  -FB 100000 -a -modoT

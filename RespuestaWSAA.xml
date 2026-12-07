@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<loginTicketResponse version="1.0">
+  <header>
+    <source>CN=wsaa, O=AFIP, C=AR, SERIALNUMBER=CUIT 33693450239</source>
+    <destination>SERIALNUMBER=CUIT 20163070694, CN=sistemaquique</destination>
+    <uniqueId>1505468779</uniqueId>
+    <generationTime>2026-09-16T16:22:32.888-03:00</generationTime>
+    <expirationTime>2026-09-17T04:22:32.888-03:00</expirationTime>
+  </header>
+  <credentials>
+    <token>PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9InllcyI/Pgo8c3NvIHZlcnNpb249IjIuMCI+CiAgICA8aWQgc3JjPSJDTj13c2FhLCBPPUFGSVAsIEM9QVIsIFNFUklBTE5VTUJFUj1DVUlUIDMzNjkzNDUwMjM5IiBkc3Q9IkNOPXdzZmUsIE89QUZJUCwgQz1BUiIgdW5pcXVlX2lkPSIxOTM1ODQ4OTEzIiBnZW5fdGltZT0iMTc4OTU4NjQ5MiIgZXhwX3RpbWU9IjE3ODk2Mjk3NTIiLz4KICAgIDxvcGVyYXRpb24gdHlwZT0ibG9naW4iIHZhbHVlPSJncmFudGVkIj4KICAgICAgICA8bG9naW4gZW50aXR5PSIzMzY5MzQ1MDIzOSIgc2VydmljZT0id3NmZSIgdWlkPSJTRVJJQUxOVU1CRVI9Q1VJVCAyMDE2MzA3MDY5NCwgQ049c2lzdGVtYXF1aXF1ZSIgYXV0aG1ldGhvZD0iY21zIiByZWdtZXRob2Q9IjIyIj4KICAgICAgICAgICAgPHJlbGF0aW9ucz4KICAgICAgICAgICAgICAgIDxyZWxhdGlvbiBrZXk9IjIwMTYzMDcwNjk0IiByZWx0eXBlPSI0Ii8+CiAgICAgICAgICAgIDwvcmVsYXRpb25zPgogICAgICAgIDwvbG9naW4+CiAgICA8L29wZXJhdGlvbj4KPC9zc28+Cg==</token>
+    <sign>FscQgd8lbeIvtJrnaed4E0VmLyYjbhDuxAwRUXh6W668LFjmBzQeSeUA4ROo5LTy8MdoDwPcjO7EArbZe6veq0fxno/Erk3M2uu2Zz8g8ZfifsLGgQ3D5LUdAnUV08X5576Qo3MAWJtGr7wYNkDfi3EGdqquZBRYKMIpwIW7xB8=</sign>
+  </credentials>
+</loginTicketResponse>

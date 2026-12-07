@@ -1,0 +1,4 @@
+Ticket de acceso (TA) válido:  2026-12-08T03:29:21.555-03:00 2026-12-07T15:29:21.555-03:00
+vea los archivos passfile*.txt tokenfile*.txt signfile*.txt gentimefile*.txt exptimefile*.txt
+la fecha y hora de vencimiento del TA se puede extraer de extimefile.txt y usar como parámetro de FacturaARCA.exe
+y evitar el mensaje: El CEE ya posee un TA valido para el acceso al WSN solicitado (en modo testing)

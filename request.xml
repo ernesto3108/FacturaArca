@@ -1,0 +1,73 @@
+Especificaciones técnicas de Servicios Web –WSFEv1 Página 138 de 156
+<soapenv:Envelope
+<soapenv:Envelope
+xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+xmlns:ar="http://ar.gov.afip.dif.FEV1/">
+<soapenv:Header/>
+<soapenv:Body>
+<ar:FECAEARegInformativo>
+<ar:Auth>
+<ar:Token>PD…</ar:Token>
+<ar:Sign>jd..</ar:Sign>
+<ar:Cuit>23000000004</ar:Cuit>
+</ar:Auth>
+<ar:FeCAEARegInfReq>
+<ar:FeCabReq>
+<ar:CantReg>1</ar:CantReg>
+<ar:PtoVta>9800</ar:PtoVta>
+<ar:CbteTipo>1</ar:CbteTipo>
+</ar:FeCabReq>
+<ar:FeDetReq>
+<ar:FECAEADetRequest>
+<ar:Concepto>1</ar:Concepto>
+<ar:DocTipo>80</ar:DocTipo>
+<ar:DocNro>30000000007</ar:DocNro>
+<ar:CbteDesde>40</ar:CbteDesde>
+<ar:CbteHasta>40</ar:CbteHasta>
+<ar:CbteFch>20110211</ar:CbteFch>
+<ar:ImpTotal>549.00</ar:ImpTotal>
+<ar:ImpTotConc>100.00</ar:ImpTotConc>  No Gravado
+<ar:ImpNeto>300</ar:ImpNeto>  Gravado. Igual a la sumatoria de BaseImp del Array de Iva.
+<ar:ImpOpEx>100.00</ar:ImpOpEx>  Imp Exento
+<ar:ImpIVA>48</ar:ImpIVA>  Importe total de IVA liquidado. Es igual a la sumatoria de Importe del Array de Iva.
+<ar:ImpTrib>1</ar:ImpTrib>  Importe total de tributos. Es igual a la sumatoria de Importe del Array de Tributos.
+<ar:MonId>PES</ar:MonId>
+<ar:MonCotiz>1</ar:MonCotiz>
+<ar:Tributos>  Detalle de Tributos
+<ar:Tributo>
+<ar:Id>2</ar:Id>
+<ar:Desc>IIBB Pcia Bs AS</ar:Desc>
+<ar:BaseImp>100</ar:BaseImp>
+<ar:Alic>1</ar:Alic>
+<ar:Importe>1</ar:Importe>
+</ar:Tributo>
+</ar:Tributos>
+<ar:Iva>  Detalle IVA Liquidado
+<ar:AlicIva>
+<ar:Id>5</ar:Id>  21% IVA
+<ar:BaseImp>100</ar:BaseImp> Base Imponible
+para la Alícuota indicada en Id
+<ar:Importe>21</ar:Importe> Imp IVA liquidado
+según Alícuota y Base Imponible.
+</ar:AlicIva>
+<ar:AlicIva>
+<ar:Id>3</ar:Id>  0% IVA
+<ar:BaseImp>100</ar:BaseImp>Base Imponible para la alícuota indicada en Id
+<ar:Importe>0</ar:Importe> Imp IVA liquidado
+según Alícuota y Base Imponible.
+</ar:AlicIva>
+<ar:AlicIva>
+<ar:Id>6</ar:Id>  27% IVA
+<ar:BaseImp>100</ar:BaseImp> Base Imponible
+para la Alícuota indicada en Id
+<ar:Importe>27</ar:Importe> Imp IVA liquidado
+según Alícuota y Base Imponible.
+</ar:AlicIva>
+</ar:Iva>
+<ar:CAEA>21064126523746</ar:CAEA>
+</ar:FECAEADetRequest>
+</ar:FeDetReq>
+</ar:FeCAEARegInfReq>
+</ar:FECAEARegInformativo>
+</soapenv:Body>
+</soapenv:Envelope>
