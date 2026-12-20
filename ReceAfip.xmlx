@@ -1,0 +1,3182 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+ReceAfip
+</name>
+</assembly>
+<members>
+<member name="T:ReceAfip.My.Resources.Resources">
+<summary>
+  Clase de recurso fuertemente tipado, para buscar cadenas traducidas, etc.
+</summary>
+</member>
+<member name="P:ReceAfip.My.Resources.Resources.ResourceManager">
+<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member>
+<member name="P:ReceAfip.My.Resources.Resources.Culture">
+<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
+</summary>
+</member>
+<member name="P:ReceAfip.DetalleFactura.Subtotal">
+ <summary>
+ SubTotal de Precios sin IVA
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:ReceAfip.DetalleFactura.SubTotalConIva">
+ <summary>
+ SubTotal del IVA + Precio Total
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:ReceAfip.DetalleFactura.getIvaUnitario">
+ <summary>
+ Valor de IVA por unidad
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:ReceAfip.DetalleFactura.getSubTotalIva">
+ <summary>
+ SubTotal del Iva Unicamente
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:ReceAfip.Factura.SubTotalPreDescuento">
+ <summary>
+ Sumarizacion de los subtotales (cantidad + pUnitario) sin iva ni descuentos
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:ReceAfip.Factura.Descuento">
+ <summary>
+ Valor Positivo que se substrae del neto
+ </summary>
+ <returns></returns>
+</member>
+<member name="P:ReceAfip.Factura.SubTotalNeto">
+ <summary>
+ SubTotalPreDescuento incluido el descuento
+ </summary>
+ <returns></returns>
+</member>
+<member name="T:ReceAfip.wswhomo.Service">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.#ctor">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECAESolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECompTotXRequestCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEDummyCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECompUltimoAutorizadoCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECompConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECAEARegInformativoCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECAEASolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECAEASinMovimientoConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECAEASinMovimientoInformarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FECAEAConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetCotizacionCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposTributosCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposMonedasCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposIvaCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposOpcionalCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposConceptoCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetPtosVentaCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposCbteCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetCondicionIvaReceptorCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposDocCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetTiposPaisesCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wswhomo.Service.FEParamGetActividadesCompleted">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAESolicitar(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAESolicitarAsync(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAESolicitarAsync(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECAERequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompTotXRequest(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompTotXRequestAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompTotXRequestAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEDummy">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEDummyAsync">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEDummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompUltimoAutorizado(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompUltimoAutorizadoAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompUltimoAutorizadoAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompConsultar(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompConsultarAsync(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECompConsultarAsync(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECompConsultaReq,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEARegInformativo(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEARegInformativoAsync(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEARegInformativoAsync(ReceAfip.wswhomo.FEAuthRequest,ReceAfip.wswhomo.FECAEARequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASolicitar(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASolicitarAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASolicitarAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASinMovimientoConsultar(ReceAfip.wswhomo.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASinMovimientoConsultarAsync(ReceAfip.wswhomo.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASinMovimientoConsultarAsync(ReceAfip.wswhomo.FEAuthRequest,System.String,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASinMovimientoInformar(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASinMovimientoInformarAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEASinMovimientoInformarAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEAConsultar(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEAConsultarAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FECAEAConsultarAsync(ReceAfip.wswhomo.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetCotizacion(ReceAfip.wswhomo.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetCotizacionAsync(ReceAfip.wswhomo.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetCotizacionAsync(ReceAfip.wswhomo.FEAuthRequest,System.String,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposTributos(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposTributosAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposTributosAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposMonedas(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposMonedasAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposMonedasAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposIva(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposIvaAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposIvaAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposOpcional(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposOpcionalAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposOpcionalAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposConcepto(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposConceptoAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposConceptoAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetPtosVenta(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetPtosVentaAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetPtosVentaAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposCbte(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposCbteAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposCbteAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetCondicionIvaReceptor(ReceAfip.wswhomo.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetCondicionIvaReceptorAsync(ReceAfip.wswhomo.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetCondicionIvaReceptorAsync(ReceAfip.wswhomo.FEAuthRequest,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposDoc(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposDocAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposDocAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposPaises(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposPaisesAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetTiposPaisesAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetActividades(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetActividadesAsync(ReceAfip.wswhomo.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.FEParamGetActividadesAsync(ReceAfip.wswhomo.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wswhomo.Service.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEAuthRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEAuthRequest.Token">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEAuthRequest.Sign">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEAuthRequest.Cuit">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.ActividadesTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ActividadesTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ActividadesTipo.Orden">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ActividadesTipo.Desc">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEActividadesResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEActividadesResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEActividadesResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEActividadesResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Err">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Err.Code">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Err.Msg">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Evt">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Evt.Code">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Evt.Msg">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.PaisTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.PaisTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.PaisTipo.Desc">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEPaisResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEPaisResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEPaisResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEPaisResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.DocTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DocTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.CondicionIvaReceptor">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CondicionIvaReceptor.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CondicionIvaReceptor.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CondicionIvaReceptor.Cmp_Clase">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.CondicionIvaReceptorResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CondicionIvaReceptorResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CondicionIvaReceptorResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CondicionIvaReceptorResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.CbteTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.PtoVenta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.PtoVenta.Nro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.PtoVenta.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.PtoVenta.Bloqueado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.PtoVenta.FchBaja">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEPtoVentaResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEPtoVentaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEPtoVentaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEPtoVentaResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.ConceptoTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.ConceptoTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.ConceptoTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.OpcionalTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.OpcionalTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.OpcionalTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.IvaTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.IvaTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.IvaTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Moneda">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Moneda.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Moneda.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Moneda.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Moneda.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.MonedaResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.MonedaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.MonedaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.MonedaResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.TributoTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.TributoTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.TributoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.TributoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.TributoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FETributoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FETributoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FETributoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FETributoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Cotizacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Cotizacion.MonId">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Cotizacion.MonCotiz">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Cotizacion.FchCotiz">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECotizacionResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECotizacionResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECotizacionResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECotizacionResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMov">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMov.CAEA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMov.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMov.PtoVta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMovResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMovConsResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovConsResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovConsResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovConsResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEAGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.CAEA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.Periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.Orden">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.FchVigDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.FchVigHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.FchTopeInf">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGet.Observaciones">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Obs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Obs.Code">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Obs.Msg">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEAGetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGetResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGetResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAGetResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEAResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAResponse.Events">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAResponse.Errors">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEACabResponse">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECabResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.Cuit">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.CantReg">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabResponse.Reproceso">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAECabResponse">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEADetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEADetResponse.CAEA">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEDetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.Concepto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.DocNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.CbteDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.CbteHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.CbteFch">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetResponse.Observaciones">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEDetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEDetResponse.CAE">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEDetResponse.CAEFchVto">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEARequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEARequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEARequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEACabRequest">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECabRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabRequest.CantReg">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabRequest.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECabRequest.CbteTipo">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAECabRequest">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEADetRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEADetRequest.CAEA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEADetRequest.CbteFchHsGen">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEDetRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.Concepto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.DocNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CbteDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CbteHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CbteFch">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.ImpTotal">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.ImpTotConc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.ImpNeto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.ImpOpEx">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.ImpTrib">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.ImpIVA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.FchServDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.FchServHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.FchVtoPago">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.MonId">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.MonCotiz">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.MonCotizSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CanMisMonExt">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CondicionIVAReceptorId">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CondicionIVAReceptorIdSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.CbtesAsoc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.Tributos">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.Iva">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.Opcionales">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.Compradores">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.PeriodoAsoc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDetRequest.Actividades">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.CbteAsoc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteAsoc.Tipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteAsoc.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteAsoc.Nro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteAsoc.Cuit">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.CbteAsoc.CbteFch">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Tributo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Tributo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Tributo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Tributo.BaseImp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Tributo.Alic">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Tributo.Importe">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.AlicIva">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.AlicIva.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.AlicIva.BaseImp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.AlicIva.Importe">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Opcional">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Opcional.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Opcional.Valor">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Comprador">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Comprador.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Comprador.DocNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Comprador.Porcentaje">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Periodo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Periodo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.Actividad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.Actividad.Id">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEDetRequest">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompConsResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.CodAutorizacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.FchVto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.Observaciones">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompConsultaResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultaResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompConsultaReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultaReq.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultaReq.CbteNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultaReq.PtoVta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FERecuperaLastCbteResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERecuperaLastCbteResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERecuperaLastCbteResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERecuperaLastCbteResponse.CbteNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERecuperaLastCbteResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERecuperaLastCbteResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.DummyResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DummyResponse.AppServer">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DummyResponse.DbServer">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.DummyResponse.AuthServer">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FERegXReqResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERegXReqResponse.RegXReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERegXReqResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FERegXReqResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEResponse.Events">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEResponse.Errors">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAERequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAERequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAERequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAESolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAESolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAESolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompTotXRequestCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompTotXRequestCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompTotXRequestCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEDummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEDummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEDummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompUltimoAutorizadoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompUltimoAutorizadoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompUltimoAutorizadoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECompConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECompConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEARegInformativoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEARegInformativoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEARegInformativoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMovimientoConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMovimientoConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovimientoConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMovimientoInformarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEASinMovimientoInformarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEASinMovimientoInformarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEAConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FECAEAConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FECAEAConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetCotizacionCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetCotizacionCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetCotizacionCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposTributosCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposTributosCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposTributosCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposMonedasCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposMonedasCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposMonedasCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposIvaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposIvaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposIvaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposOpcionalCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposOpcionalCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposOpcionalCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposConceptoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposConceptoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposConceptoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetPtosVentaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetPtosVentaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetPtosVentaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposCbteCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposCbteCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposCbteCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetCondicionIvaReceptorCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetCondicionIvaReceptorCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetCondicionIvaReceptorCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposDocCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposDocCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposDocCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposPaisesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetTiposPaisesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetTiposPaisesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetActividadesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wswhomo.FEParamGetActividadesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wswhomo.FEParamGetActividadesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Service">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.#ctor">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECAESolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECompTotXRequestCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEDummyCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECompUltimoAutorizadoCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECompConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECAEARegInformativoCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECAEASolicitarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECAEASinMovimientoConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECAEASinMovimientoInformarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FECAEAConsultarCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetCotizacionCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposTributosCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposMonedasCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposIvaCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposOpcionalCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposConceptoCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetPtosVentaCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposCbteCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetCondicionIvaReceptorCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposDocCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetTiposPaisesCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.servicios1.Service.FEParamGetActividadesCompleted">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAESolicitar(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAESolicitarAsync(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECAERequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAESolicitarAsync(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECAERequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompTotXRequest(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompTotXRequestAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompTotXRequestAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEDummy">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEDummyAsync">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEDummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompUltimoAutorizado(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompUltimoAutorizadoAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompUltimoAutorizadoAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompConsultar(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompConsultarAsync(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECompConsultaReq)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECompConsultarAsync(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECompConsultaReq,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEARegInformativo(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEARegInformativoAsync(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECAEARequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEARegInformativoAsync(ReceAfip.servicios1.FEAuthRequest,ReceAfip.servicios1.FECAEARequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASolicitar(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASolicitarAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASolicitarAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASinMovimientoConsultar(ReceAfip.servicios1.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASinMovimientoConsultarAsync(ReceAfip.servicios1.FEAuthRequest,System.String,System.Int32)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASinMovimientoConsultarAsync(ReceAfip.servicios1.FEAuthRequest,System.String,System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASinMovimientoInformar(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASinMovimientoInformarAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEASinMovimientoInformarAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEAConsultar(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEAConsultarAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int16)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FECAEAConsultarAsync(ReceAfip.servicios1.FEAuthRequest,System.Int32,System.Int16,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetCotizacion(ReceAfip.servicios1.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetCotizacionAsync(ReceAfip.servicios1.FEAuthRequest,System.String,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetCotizacionAsync(ReceAfip.servicios1.FEAuthRequest,System.String,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposTributos(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposTributosAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposTributosAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposMonedas(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposMonedasAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposMonedasAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposIva(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposIvaAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposIvaAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposOpcional(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposOpcionalAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposOpcionalAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposConcepto(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposConceptoAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposConceptoAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetPtosVenta(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetPtosVentaAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetPtosVentaAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposCbte(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposCbteAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposCbteAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetCondicionIvaReceptor(ReceAfip.servicios1.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetCondicionIvaReceptorAsync(ReceAfip.servicios1.FEAuthRequest,System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetCondicionIvaReceptorAsync(ReceAfip.servicios1.FEAuthRequest,System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposDoc(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposDocAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposDocAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposPaises(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposPaisesAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetTiposPaisesAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetActividades(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetActividadesAsync(ReceAfip.servicios1.FEAuthRequest)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.FEParamGetActividadesAsync(ReceAfip.servicios1.FEAuthRequest,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.servicios1.Service.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEAuthRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEAuthRequest.Token">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEAuthRequest.Sign">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEAuthRequest.Cuit">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.ActividadesTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ActividadesTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ActividadesTipo.Orden">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ActividadesTipo.Desc">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEActividadesResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEActividadesResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEActividadesResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEActividadesResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Err">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Err.Code">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Err.Msg">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Evt">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Evt.Code">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Evt.Msg">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.PaisTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.PaisTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.PaisTipo.Desc">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEPaisResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEPaisResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEPaisResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEPaisResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.DocTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DocTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.CondicionIvaReceptor">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CondicionIvaReceptor.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CondicionIvaReceptor.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CondicionIvaReceptor.Cmp_Clase">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.CondicionIvaReceptorResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CondicionIvaReceptorResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CondicionIvaReceptorResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CondicionIvaReceptorResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.CbteTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.PtoVenta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.PtoVenta.Nro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.PtoVenta.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.PtoVenta.Bloqueado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.PtoVenta.FchBaja">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEPtoVentaResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEPtoVentaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEPtoVentaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEPtoVentaResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.ConceptoTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.ConceptoTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.ConceptoTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.OpcionalTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.OpcionalTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.OpcionalTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.IvaTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.IvaTipoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.IvaTipoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Moneda">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Moneda.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Moneda.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Moneda.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Moneda.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.MonedaResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.MonedaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.MonedaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.MonedaResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.TributoTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.TributoTipo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.TributoTipo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.TributoTipo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.TributoTipo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FETributoResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FETributoResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FETributoResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FETributoResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Cotizacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Cotizacion.MonId">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Cotizacion.MonCotiz">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Cotizacion.FchCotiz">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECotizacionResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECotizacionResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECotizacionResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECotizacionResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMov">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMov.CAEA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMov.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMov.PtoVta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMovResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMovConsResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovConsResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovConsResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovConsResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEAGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.CAEA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.Periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.Orden">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.FchVigDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.FchVigHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.FchTopeInf">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGet.Observaciones">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Obs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Obs.Code">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Obs.Msg">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEAGetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGetResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGetResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAGetResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEAResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAResponse.Events">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAResponse.Errors">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEACabResponse">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECabResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.Cuit">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.CantReg">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabResponse.Reproceso">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAECabResponse">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEADetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEADetResponse.CAEA">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEDetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.Concepto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.DocNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.CbteDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.CbteHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.CbteFch">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetResponse.Observaciones">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEDetResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEDetResponse.CAE">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEDetResponse.CAEFchVto">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEARequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEARequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEARequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEACabRequest">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECabRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabRequest.CantReg">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabRequest.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECabRequest.CbteTipo">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAECabRequest">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEADetRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEADetRequest.CAEA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEADetRequest.CbteFchHsGen">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEDetRequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.Concepto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.DocNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CbteDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CbteHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CbteFch">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.ImpTotal">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.ImpTotConc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.ImpNeto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.ImpOpEx">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.ImpTrib">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.ImpIVA">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.FchServDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.FchServHasta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.FchVtoPago">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.MonId">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.MonCotiz">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.MonCotizSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CanMisMonExt">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CondicionIVAReceptorId">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CondicionIVAReceptorIdSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.CbtesAsoc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.Tributos">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.Iva">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.Opcionales">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.Compradores">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.PeriodoAsoc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDetRequest.Actividades">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.CbteAsoc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteAsoc.Tipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteAsoc.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteAsoc.Nro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteAsoc.Cuit">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.CbteAsoc.CbteFch">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Tributo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Tributo.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Tributo.Desc">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Tributo.BaseImp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Tributo.Alic">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Tributo.Importe">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.AlicIva">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.AlicIva.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.AlicIva.BaseImp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.AlicIva.Importe">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Opcional">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Opcional.Id">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Opcional.Valor">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Comprador">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Comprador.DocTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Comprador.DocNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Comprador.Porcentaje">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Periodo.FchDesde">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Periodo.FchHasta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.Actividad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.Actividad.Id">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEDetRequest">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompConsResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.Resultado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.CodAutorizacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.EmisionTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.FchVto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.FchProceso">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.Observaciones">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompConsultaResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultaResponse.ResultGet">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultaResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultaResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompConsultaReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultaReq.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultaReq.CbteNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultaReq.PtoVta">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FERecuperaLastCbteResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERecuperaLastCbteResponse.PtoVta">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERecuperaLastCbteResponse.CbteTipo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERecuperaLastCbteResponse.CbteNro">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERecuperaLastCbteResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERecuperaLastCbteResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.DummyResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DummyResponse.AppServer">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DummyResponse.DbServer">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.DummyResponse.AuthServer">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FERegXReqResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERegXReqResponse.RegXReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERegXReqResponse.Errors">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FERegXReqResponse.Events">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEResponse">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEResponse.FeCabResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEResponse.FeDetResp">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEResponse.Events">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEResponse.Errors">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAERequest">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAERequest.FeCabReq">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAERequest.FeDetReq">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAESolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAESolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAESolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompTotXRequestCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompTotXRequestCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompTotXRequestCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEDummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEDummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEDummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompUltimoAutorizadoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompUltimoAutorizadoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompUltimoAutorizadoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECompConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECompConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEARegInformativoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEARegInformativoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEARegInformativoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASolicitarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASolicitarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASolicitarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMovimientoConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMovimientoConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovimientoConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMovimientoInformarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEASinMovimientoInformarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEASinMovimientoInformarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEAConsultarCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FECAEAConsultarCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FECAEAConsultarCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetCotizacionCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetCotizacionCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetCotizacionCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposTributosCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposTributosCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposTributosCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposMonedasCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposMonedasCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposMonedasCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposIvaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposIvaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposIvaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposOpcionalCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposOpcionalCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposOpcionalCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposConceptoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposConceptoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposConceptoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetPtosVentaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetPtosVentaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetPtosVentaCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposCbteCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposCbteCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposCbteCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetCondicionIvaReceptorCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetCondicionIvaReceptorCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetCondicionIvaReceptorCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposDocCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposDocCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposDocCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposPaisesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetTiposPaisesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetTiposPaisesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetActividadesCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.servicios1.FEParamGetActividadesCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.servicios1.FEParamGetActividadesCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wsaa.LoginCMSService">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wsaa.LoginCMSService.#ctor">
+<remarks/>
+</member>
+<member name="E:ReceAfip.wsaa.LoginCMSService.loginCmsCompleted">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wsaa.LoginCMSService.loginCms(System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wsaa.LoginCMSService.loginCmsAsync(System.String)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wsaa.LoginCMSService.loginCmsAsync(System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.wsaa.LoginCMSService.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wsaa.loginCmsCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.wsaa.loginCmsCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.wsaa.loginCmsCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.PersonaServiceA4">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.#ctor">
+<remarks/>
+</member>
+<member name="E:ReceAfip.WSPSA4.PersonaServiceA4.dummyCompleted">
+<remarks/>
+</member>
+<member name="E:ReceAfip.WSPSA4.PersonaServiceA4.getPersonaCompleted">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.dummy">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.dummyAsync">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.dummyAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.getPersona(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.getPersonaAsync(System.String,System.String,System.Int64,System.Int64)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.getPersonaAsync(System.String,System.String,System.Int64,System.Int64,System.Object)">
+<remarks/>
+</member>
+<member name="M:ReceAfip.WSPSA4.PersonaServiceA4.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.dummyReturn">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dummyReturn.appserver">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dummyReturn.authserver">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dummyReturn.dbserver">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.telefono">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.telefono.numero">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.telefono.numeroSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.telefono.tipoLinea">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.telefono.tipoTelefono">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.relacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.ffRelacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.ffRelacionSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.ffVencimiento">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.ffVencimientoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.idPersona">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.idPersonaAsociada">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.idPersonaAsociadaSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.subtipoRelacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.relacion.tipoRelacion">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.regimen">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.descripcionRegimen">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.diaPeriodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.diaPeriodoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.estado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.idImpuesto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.idRegimen">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.idRegimenSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.periodoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.regimen.tipoRegimen">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.impuesto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.descripcionImpuesto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.diaPeriodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.diaPeriodoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.estado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.ffInscripcion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.ffInscripcionSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.idImpuesto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.impuesto.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.email">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.email.direccion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.email.estado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.email.tipoEmail">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.domicilio">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.codPostal">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.datoAdicional">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.descripcionProvincia">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.direccion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.idProvincia">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.idProvinciaSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.localidad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.orden">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.ordenSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.tipoDatoAdicional">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.domicilio.tipoDomicilio">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.dependencia">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dependencia.descripcionDependencia">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dependencia.idDependencia">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dependencia.idDependenciaSpecified">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.categoria">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.descripcionCategoria">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.estado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.idCategoria">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.idCategoriaSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.idImpuesto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.idImpuestoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.categoria.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.actividad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.descripcionActividad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.idActividad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.idActividadSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.nomenclador">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.nomencladorSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.orden">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.ordenSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.periodo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.actividad.periodoSpecified">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.persona">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.actividad">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.apellido">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.cantidadSociosEmpresaMono">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.cantidadSociosEmpresaMonoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.categoria">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.claveInactivaAsociada">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.dependencia">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.domicilio">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.email">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.estadoClave">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaContratoSocial">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaContratoSocialSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaFallecimiento">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaFallecimientoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaInscripcion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaInscripcionSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaJubilado">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaJubiladoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaNacimiento">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaNacimientoSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaVencimientoMigracion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.fechaVencimientoMigracionSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.formaJuridica">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.idPersona">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.idPersonaSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.impuesto">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.leyJubilacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.leyJubilacionSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.localidadInscripcion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.mesCierre">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.mesCierreSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.nombre">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.numeroDocumento">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.numeroInscripcion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.organismoInscripcion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.organismoOriginante">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.porcentajeCapitalNacional">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.porcentajeCapitalNacionalSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.provinciaInscripcion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.razonSocial">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.regimen">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.relacion">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.sexo">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.telefono">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.tipoClave">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.tipoDocumento">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.tipoOrganismoOriginante">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.tipoPersona">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.persona.tipoResidencia">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.metadata">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.metadata.fechaHora">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.metadata.fechaHoraSpecified">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.metadata.servidor">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.personaReturn">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.personaReturn.metadata">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.personaReturn.persona">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.dummyCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.dummyCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.dummyCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.getPersonaCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:ReceAfip.WSPSA4.getPersonaCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:ReceAfip.WSPSA4.getPersonaCompletedEventArgs.Result">
+<remarks/>
+</member>
+</members>
+</doc>
