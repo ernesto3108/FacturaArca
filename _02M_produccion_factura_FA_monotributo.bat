@@ -8,4 +8,4 @@ REM 9 proveedor del exterior
 REM 10 cliente del exterior
 REM 14 organismo del estado / público
 
-FacturaARCA -catIVA 6 -cuit 20436882425 -FA 331.5 -a -f -s -modoP 
+FacturaARCA -catIVA 6 -cuit 20xxxxxxxxx -FA 331.5 -a -f -s -modoP 

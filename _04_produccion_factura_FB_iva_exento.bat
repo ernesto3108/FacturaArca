@@ -1,4 +1,4 @@
-REM FACTURA "B" A 
+REM FACTURA "B" A EXENTO
 REM catIVA =Categoria IVA receptor ID AQUI 4 => -caIVA 4
 REM 1 responsable inscripto
 REM 4 exento

@@ -1,4 +1,4 @@
-REM FACTURA "A" A CONSUMIDOR FINAL
+REM FACTURA "B" A CONSUMIDOR FINAL
 REM catIVA =Categoria IVA receptor ID AQUI 5 => -catIVA 5
 REM 1 responsable inscripto
 REM 4 exento
